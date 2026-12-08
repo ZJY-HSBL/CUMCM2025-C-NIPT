@@ -3,7 +3,7 @@
 **2025 年高教社杯全国大学生数学建模竞赛 C 题：NIPT 的时点选择与胎儿的异常判定**  
 *2025 CUMCM, Problem C: NIPT Timing and Fetal Abnormality Assessment*
 
-本仓库归档 2025 年参赛时提交的四个 Python 程序，同时提供事后审查记录。`src/original/` 是原始提交程序的逐字节副本，**不意味着模型已得到独立验证，也不意味着可用于医学决策**。已发现影响结果有效性的建模与验证问题，参见 [审查报告](docs/AUDIT.md)。
+2025 年数学建模竞赛 C 题的参赛代码归档。`src/original/` 保存当时提交的四个 Python 程序，赛后检查见 [审查报告](docs/AUDIT.md)。模型未经过独立医学验证，不能用于临床决策。
 
 This repository preserves the four originally submitted Python scripts, alongside a post-submission technical audit. The original code has **not** been independently validated or cleared for clinical use. See [Audit report](docs/AUDIT.md).
 
